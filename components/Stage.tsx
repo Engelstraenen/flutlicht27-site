@@ -39,8 +39,8 @@ const FILM2 = [
 // Scroll-Videos (All-Intra, damit jedes Bild direkt anspringbar ist). Leerer Pfad = Standbild-Fassung.
 // Clip 1 läuft über Film 1 bis in Brücke A (endet auf dem Court von oben), Clip 2 von Brücke B bis zur Bar.
 // Je Clip zwei Größen: Desktop 1920×1080, Handy 960×540 (Dateiname mit -m).
-const CLIP1 = "/video/clip1.mp4";
-const CLIP2 = "/video/clip2.mp4";
+const CLIP1 = "/video/clip1.mp4?v=w21";
+const CLIP2 = "/video/clip2.mp4?v=w21";
 const mobileSrc = (p: string) => p.replace(".mp4", "-m.mp4");
 // Bilder mit 2560er Original haben eine 1280er Fassung fürs Handy
 const HAS_1280 = ["/img/hall.jpg", "/img/court-top.jpg", "/img/counter.jpg", "/img/hall-top.jpg", "/img/bar.jpg"];
@@ -54,7 +54,7 @@ const CLIP2_END = 1;
 const CLIP2_WIPE = false;
 const D_COVER = S.bridgeD[0] + 0.55 * (S.bridgeD[1] - S.bridgeD[0]); // vh, ab hier ist das Bild ganz gelb
 // Clip 3: Ball auf der Theke → Bar → Aufstieg → Halle exakt von oben. Leer = Standbilder als Platzhalter.
-const CLIP3 = "/video/clip3.mp4";
+const CLIP3 = "/video/clip3.mp4?v=w21";
 const C_PLAN = S.bridgeC[0] + 0.02 * (S.bridgeC[1] - S.bridgeC[0]); // vh, hier steht Film 3 auf dem letzten Bild
 // Position des Balls im ersten Bild von Film 3 (Anteil der Bildbreite/-höhe, Bild 16:9) und Durchmesser (Anteil der Höhe)
 const LAND = { x: 0.51, y: 0.657, d: 0.26 };
